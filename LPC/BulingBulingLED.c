@@ -1,0 +1,11 @@
+#include <LPC13xx.h>
+const unsigned char LEDTAB [] = 
+{
+    0xFE, 0xFD, 0xFB, 0xF7, 0xEF, 0xDF, 0xBF, 0x7F
+};
+
+int main (void)
+{
+    int i ,j;
+    
+}
